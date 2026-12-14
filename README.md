@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Avni%20Singhal&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20AI%2FML%20Learner%20%C2%B7%20Builder&descSize=16&descAlignY=58&descColor=c9b8e8&animation=fadeIn" width="100%" alt="Avni Singhal" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Avni%20Singhal&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%C2%B7%20Backend%20and%20AI%20Systems&descSize=16&descAlignY=58&descColor=c9b8e8&animation=fadeIn" width="100%" alt="Avni Singhal" />
 
 </div>
 
@@ -17,14 +17,14 @@
 
 <!-- Replace YOUR_* with your actual usernames/links -->
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f0f1a?style=for-the-badge&logo=vercel&logoColor=c9b8e8&labelColor=0f0f1a)](https://avnisinghal.tech)&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f0f1a?style=for-the-badge&logo=vercel&logoColor=c9b8e8&labelColor=0f0f1a)](https://herdevdiary.vercel.app/)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0f0f1a?style=for-the-badge&logo=linkedin&logoColor=c9b8e8&labelColor=0f0f1a)](https://www.linkedin.com/in/avnisinghal001)&nbsp;
 [![X](https://img.shields.io/badge/X%20%2F%20Twitter-0f0f1a?style=for-the-badge&logo=x&logoColor=c9b8e8&labelColor=0f0f1a)](https://x.com/YOUR_TWITTER_USERNAME)&nbsp;
 [![Email](https://img.shields.io/badge/Email-0f0f1a?style=for-the-badge&logo=gmail&logoColor=c9b8e8&labelColor=0f0f1a)](mailto:singhalavni26@gmail.com)&nbsp;
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0f0f1a?style=for-the-badge&logo=huggingface&logoColor=c9b8e8&labelColor=0f0f1a)](https://huggingface.co/avnisinghal001)
 
 <!--[![Medium](https://img.shields.io/badge/Medium-0f0f1a?style=for-the-badge&logo=medium&logoColor=c9b8e8&labelColor=0f0f1a)](https://medium.com/@YOUR_MEDIUM_USERNAME)&nbsp; -->
-[![LeetCode](https://img.shields.io/badge/LeetCode-0f0f1a?style=for-the-badge&logo=leetcode&logoColor=c9b8e8&labelColor=0f0f1a)](https://leetcode.com/avnisinghal1)&nbsp;
+[![LeetCode](https://img.shields.io/badge/LeetCode-0f0f1a?style=for-the-badge&logo=leetcode&logoColor=c9b8e8&labelColor=0f0f1a)](https://leetcode.com/u/avnisinghal1/)&nbsp;
 <!--[![Kaggle](https://img.shields.io/badge/Kaggle-0f0f1a?style=for-the-badge&logo=kaggle&logoColor=c9b8e8&labelColor=0f0f1a)](https://www.kaggle.com/YOUR_KAGGLE_USERNAME)&nbsp;
 [![Dev.to](https://img.shields.io/badge/Dev.to-0f0f1a?style=for-the-badge&logo=devdotto&logoColor=c9b8e8&labelColor=0f0f1a)](https://dev.to/YOUR_DEVTO_USERNAME) -->
 
@@ -56,19 +56,19 @@
 
 ```
 Name         Avni Singhal
-Degree       B.Tech Computer Science & Engineering
-Focus        Software Engineering · AI/ML · Full-Stack
-Currently    Building, learning and shipping
+Degree       B.Tech CSE · IIIT Vadodara '28
+Focus        Software Engineering · Backend · AI/ML
+Currently    Building reliable software and AI systems
 Mindset      Products that matter
-Status       Open to internships & collaborations
+Status       Open to 2027 internships & collaborations
 ```
 
 <br/>
 
-I am a computer science student who builds things to understand them.
-My curiosity lives at the intersection of **intelligent systems** and
-**real-world product thinking**, the kind of software that actually
-changes how people work, learn or create.
+I am a third-year CSE undergraduate who enjoys understanding how systems work and building software that solves real problems.
+My interests lie in **software engineering, backend systems and applied AI**.
+I was selected for **Amazon ML Summer School 2026** and reached the semi-finals of **Flipkart GRiD 8.0**.
+My team was a **Hack This Fall 2025 Top 10 Finalist**, winning three partner tracks. I also contribute to open source through GirlScript Summer of Code and practise DSA in C++.
 
 </td>
 <td width="5%"></td>
@@ -102,21 +102,21 @@ changes how people work, learn or create.
 
 **Backend Engineering**
 
-Designing scalable APIs, understanding distributed systems and learning how production software actually holds together under pressure.
+Built production backend systems for [ArnabDzns Store](https://store.arnabdzns.com/), focusing on secure payments, reliable delivery and fault-tolerant LLM orchestration.
 
 </td>
 <td align="center" width="33%" valign="top">
 
 **AI / ML Products**
 
-Moving beyond notebooks, building end-to-end AI-ML pipelines that solve defined problems, not just achieve benchmark scores.
+Built [Everstate](https://everstate.vercel.app/) for long-term AI agent memory and [TraFix](https://trafix-arisyn.vercel.app/) for traffic prediction and resource optimization using machine learning.
 
 </td>
 <td align="center" width="33%" valign="top">
 
 **Full-Stack Development**
 
-Connecting data, logic and interface into products that feel complete, from database schema to the final rendered component.
+Built [StylMe](https://fitstylme.vercel.app/), an AI shopping assistant with real-time voice conversations, personalized recommendations and multi-agent orchestration.
 
 </td>
 </tr>
@@ -241,9 +241,9 @@ Connecting data, logic and interface into products that feel complete, from data
 
 <br/>
 
-- System design patterns and how large-scale backends are architected
-- End-to-end ML pipelines: from raw data to deployed model
-- How AI products are built beyond the demo stage
+- Distributed systems, reliable backend architecture and database optimization
+- Machine learning, multimodal systems and model evaluation
+- LLM orchestration, retrieval systems and long-term memory for AI agents
 - Open source contribution and building in public
 - The intersection of product thinking and technical execution
 
@@ -261,7 +261,7 @@ Connecting data, logic and interface into products that feel complete, from data
 
 | &nbsp; | What |
 |---|---|
-| **Internships** | Software Engineering, Backend, Full-Stack, AI-ML Engineering |
+| **Internships** | Software Engineering, Backend, Full-Stack and AI/ML Engineering (2027) |
 | **Collaborations** | Open source projects, AI/ML products, side projects with real users |
 <!--| **Writing** | Technical blogs, learnings, build logs | -->
 <!--| **Conversations** | Systems, product, career, anything at the intersection of tech and impact |-->
@@ -281,10 +281,10 @@ Connecting data, logic and interface into products that feel complete, from data
 <div align="center">
 
 <sub>
-Avni Singhal &nbsp;·&nbsp; B.Tech CSE &nbsp;·&nbsp;
+Avni Singhal &nbsp;·&nbsp; IIIT Vadodara 2028 &nbsp;·&nbsp;
 <a href="https://github.com/avnisinghal001">github</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/avnisinghal001">linkedin</a> &nbsp;·&nbsp;
-<a href="https://avnisinghal.tech">portfolio</a>
+<a href="https://herdevdiary.vercel.app/">portfolio</a>
 </sub>
 
 </div>
